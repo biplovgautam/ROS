@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from my_interface/srv/AddNum.srv
+// generated code does not contain a copyright notice
+
+
+module my_interface {
+  module srv {
+    struct AddNum_Request {
+      int64 num1;
+
+      int64 num2;
+    };
+    struct AddNum_Response {
+      int64 response;
+    };
+  };
+};

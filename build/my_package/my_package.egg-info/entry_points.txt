@@ -1,0 +1,13 @@
+[console_scripts]
+my_action_client = my_package.first_action_client:main
+my_action_server = my_package.first_action_server:main
+my_client = my_package.first_service_client:main
+my_interface = my_package.first_interface:main
+my_listener = my_package.first_sub:main
+my_parameter = my_package.first_parameter:main
+my_service = my_package.first_service:main
+my_talker = my_package.first_pub:main
+temperature_bridge = my_package.temperature_bridge:main
+temperature_listener = my_package.temperature_sub:main
+temperature_talker = my_package.temperature_pub:main
+

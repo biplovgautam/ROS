@@ -1,0 +1,15 @@
+/home/ubuntu/ros_ws/src/install/my_interface/share/ament_index/resource_index/package_run_dependencies/my_interface
+/home/ubuntu/ros_ws/src/install/my_interface/share/ament_index/resource_index/parent_prefix_path/my_interface
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/environment/ament_prefix_path.sh
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/environment/ament_prefix_path.dsv
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/environment/path.sh
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/environment/path.dsv
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/local_setup.bash
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/local_setup.sh
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/local_setup.zsh
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/local_setup.dsv
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/package.dsv
+/home/ubuntu/ros_ws/src/install/my_interface/share/ament_index/resource_index/packages/my_interface
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/cmake/my_interfaceConfig.cmake
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/cmake/my_interfaceConfig-version.cmake
+/home/ubuntu/ros_ws/src/install/my_interface/share/my_interface/package.xml
